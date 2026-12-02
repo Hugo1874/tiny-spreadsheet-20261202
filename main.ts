@@ -11,4 +11,4 @@ const F={SUM:a=>Ag(a,x=>Fn(x.reduce((s,y)=>s+y,0))),AVERAGE:a=>Ag(a,x=>x.length=
 const B=(o,a,b)=>o=='&'?(s=>E(s)?s:(t=>E(t)?t:s+t)(T(b)))(T(a)):'=<>'.includes(o[0])?(E(a)?a:E(b)?b:(d=>o=='='?d===0:o=='<>'?d!==0:o=='<'?d<0:o=='>'?d>0:o=='<='?d<=0:d>=0)(Or(a,b))):(x=>E(x)?x:(y=>E(y)?y:o=='^'?(x===0?(y===0?NU:y<0?DI:0):(p=>Number.isNaN(p)?NU:Fn(p))(Math.pow(x,y))):o=='/'?(y===0?DI:Fn(x/y)):Fn(o=='+'?x+y:o=='-'?x-y:x*y))(N(b)))(N(a));
 const ev=n=>n[0]=='l'?n[1]:n[0]=='r'?G(n[1],n[2]):n[0]=='R'?VA:n[0]=='w'?NM:n[0]=='u'?(v=>n[1]=='+'?v:(x=>E(x)?x:x===0?0:-x)(N(v)))(ev(n[2])):n[0]=='f'?(F[n[1]]?F[n[1]](n[2]):NM):B(n[1],ev(n[2]),ev(n[3]));
 const Fm=v=>E(v)?v.e:typeof v=='string'?JSON.stringify(v):typeof v=='boolean'?(v?'TRUE':'FALSE'):v+'';return fs.map(x=>String.fromCharCode(64+x.c)+x.r+'\t'+Fm(G(x.c,x.r))+'\n').join('')}
-for(const id of RD(I)){const d=O+'/'+id;MD(d,{recursive:true});WF(d+'/values.txt',wb(RF(I+'/'+id+'/workbook.txt','utf8')))}
+for(const id of RD(I)){try{const d=O+'/'+id;MD(d,{recursive:true});WF(d+'/values.txt',wb(RF(I+'/'+id+'/workbook.txt','utf8')))}catch{}}
